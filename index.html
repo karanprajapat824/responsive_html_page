@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Responsive Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">MyBrand</a>
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          ☰
+        </button>
+        <nav id="main-nav" class="main-nav" aria-hidden="true" hidden>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Build something amazing</h1>
+          <p>
+            Our platform helps you create, grow, and manage your projects
+            seamlessly — on any device.
+          </p>
+          <a href="#features" class="cta">Explore Features</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Features you'll love</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>Fast & Lightweight</h3>
+            <p>
+              Optimized for speed and efficiency, so your users get the best
+              experience possible.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Responsive Design</h3>
+            <p>
+              Looks great on mobile, tablet, and desktop — no extra work
+              required.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Secure & Reliable</h3>
+            <p>
+              Data protection and uptime are our top priorities, so you can
+              build with confidence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          We are a team of passionate developers and designers, dedicated to
+          building tools that empower people and businesses worldwide. Our
+          mission is to make technology accessible and delightful to use.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Call-to-Action -->
+    <section id="contact" class="cta-section">
+      <div class="container">
+        <h2>Ready to get started?</h2>
+        <p>
+          Sign up today and join thousands of happy customers using our
+          platform.
+        </p>
+        <a href="#" class="cta">Sign Up Now</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-about">
+          <h3>MyBrand</h3>
+          <p>
+            Building tools that make life easier and more enjoyable for
+            everyone.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Email: support@mybrand.com</p>
+          <p>Phone: +1 555 123 4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 MyBrand. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile nav toggle
+      const btn = document.querySelector(".nav-toggle");
+      const nav = document.getElementById("main-nav");
+      btn.addEventListener("click", () => {
+        const expanded = btn.getAttribute("aria-expanded") === "true";
+        btn.setAttribute("aria-expanded", String(!expanded));
+        nav.toggleAttribute("hidden");
+        nav.setAttribute("aria-hidden", String(expanded));
+      });
+    </script>
+  </body>
+</html>
